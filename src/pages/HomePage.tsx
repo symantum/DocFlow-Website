@@ -164,7 +164,7 @@ export default function HomePage() {
               </div>
               <div className="flow-well-body">
                 <p className="flow-well-headline">
-                  Synced validated data into ERPs & Accounting Systems
+                  Sync validated data into ERPs & Accounting Systems
                 </p>
                 <div className="chip-row justify-center">
                   {exportDestinations.map(({ label, image }) => (
