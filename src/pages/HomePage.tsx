@@ -18,10 +18,10 @@ const importTypes = [
 ]
 
 const exportDestinations = [
-  { label: 'Xero', image: '/images/home/chip-xero.png' },
-  { label: 'MYOB', image: '/images/home/chip-myob.png' },
   { label: 'SFTP', image: '/images/home/chip-sftp.png' },
   { label: 'API', image: '/images/home/chip-api.png' },
+  { label: 'Xero', image: '/images/home/chip-xero.png' },
+  { label: 'MYOB', image: '/images/home/chip-myob.png' },
 ]
 
 const modules = [
@@ -164,7 +164,7 @@ export default function HomePage() {
               </div>
               <div className="flow-well-body">
                 <p className="flow-well-headline">
-                  Synced validated data into
+                  Synced validated data into ERPs & Accounting Systems
                 </p>
                 <div className="chip-row justify-center">
                   {exportDestinations.map(({ label, image }) => (
